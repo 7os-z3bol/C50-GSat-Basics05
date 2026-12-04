@@ -1,4 +1,10 @@
-﻿class Program
+﻿enum Genre
+{
+    Fiction,
+    NonFiction,
+    Science
+}
+class Program
 {
     static void Main(string[] args)
     {
@@ -20,15 +26,22 @@
 
         #region Q3
         //Q-3: Add a public string Title; field to Book. Print it from Main. Does it compile? Why?
-        Console.WriteLine(b1.Title);
+        //Console.WriteLine(b1.Title);
+        #endregion
+
+        #region Q4
+        //Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book,
+        //it Genre.Science, and print it.
+        b1.Genre = Genre.Science;
+        Console.WriteLine(b1.Genre);
         #endregion
 
     }
 }
-
 class Book
 {
     private string password = "secret";
     internal int copiesInStock = 5;
     public string Title;
+    public Genre Genre ;
 }
