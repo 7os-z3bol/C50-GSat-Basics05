@@ -1,4 +1,6 @@
-﻿enum Genre
+﻿using System.Net.NetworkInformation;
+
+enum Genre
 {
     Fiction,
     NonFiction,
@@ -32,8 +34,17 @@ class Program
         #region Q4
         //Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book,
         //it Genre.Science, and print it.
-        b1.Genre = Genre.Science;
-        Console.WriteLine(b1.Genre);
+        //b1.Genre = Genre.Science;
+        //Console.WriteLine(b1.Genre);
+        #endregion
+
+        #region Q5
+        //Q5 :Using the Genre enum above, print the underlying int value of
+        //Genre.Fiction, Genre.NonFiction, and Genre.Science by casting each to int
+        
+        //Console.WriteLine((int)Genre.Fiction);
+        //Console.WriteLine((int)Genre.NonFiction);
+        //Console.WriteLine((int)Genre.Science);
         #endregion
 
     }
