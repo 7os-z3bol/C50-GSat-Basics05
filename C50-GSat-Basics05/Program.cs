@@ -11,8 +11,17 @@
         //Console.WriteLine( b1.password = "secret"); // This line will cause a compilation error because 'password' is private
         #endregion
 
-        
-        Console.WriteLine(b1.copiesInStock = 10); // This line is valid because 'copiesInStock' is internal and accessible within the same assembly
+        #region Q2
+        //Q-2: Add an internal int copiesInStock = 5; field to Book.Print it from Main.Does it compile? 
+        //Why?
+        //Console.WriteLine(b1.copiesInStock = 10); // This line is valid because 'copiesInStock' is internal and accessible within the same assembly
+        #endregion
+
+
+        #region Q3
+        //Q-3: Add a public string Title; field to Book. Print it from Main. Does it compile? Why?
+        Console.WriteLine(b1.Title);
+        #endregion
 
     }
 }
@@ -21,4 +30,5 @@ class Book
 {
     private string password = "secret";
     internal int copiesInStock = 5;
+    public string Title;
 }
