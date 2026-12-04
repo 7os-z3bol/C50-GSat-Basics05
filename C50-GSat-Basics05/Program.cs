@@ -12,12 +12,13 @@
         #endregion
 
         
-       
+        Console.WriteLine(b1.copiesInStock = 10); // This line is valid because 'copiesInStock' is internal and accessible within the same assembly
+
     }
 }
 
 class Book
 {
     private string password = "secret";
-   
+    internal int copiesInStock = 5;
 }
